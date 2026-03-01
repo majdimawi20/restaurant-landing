@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <title>L'Antica Tradizione </title>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41132", // Vibrant red for CTA
+                        "accent-burgundy": "#800020",
+                        "accent-olive": "#556B2F",
+                        "accent-cream": "#F5F5DC",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221013",
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Newsreader', serif;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+    <!-- Top Navigation Bar -->
+    <nav
+        class="sticky top-0 z-50 flex items-center bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md p-4 border-b border-accent-burgundy/20 justify-between">
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-3xl">local_pizza</span>
+            <h2 class="text-slate-900 dark:text-slate-100 text-xl font-display font-bold leading-tight tracking-tight">
+                L'Antica Tradizione</h2>
+        </div>
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="text-sm font-medium hover:text-primary transition-colors" href="#heritage">Heritage</a>
+            <a class="text-sm font-medium hover:text-primary transition-colors" href="#menu">Menu</a>
+            <a class="text-sm font-medium hover:text-primary transition-colors" href="#offers">Offers</a>
+            <a class="text-sm font-medium hover:text-primary transition-colors" href="#contact">Contact</a>
+        </div>
+        <div class="flex items-center">
+            <button
+                class="bg-primary hover:bg-primary/90 text-white px-6 py-2 rounded-lg text-sm font-bold transition-all shadow-lg shadow-primary/20">
+                Order Now
+            </button>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <header class="relative @container">
+        <div class="flex min-h-[85vh] flex-col gap-6 bg-cover bg-center bg-no-repeat items-center justify-center p-6 text-center"
+            data-alt="Authentic Neapolitan pizza in a traditional stone oven with glowing embers"
+            style='background-image: linear-gradient(rgba(34, 16, 19, 0.7), rgba(34, 16, 19, 0.8)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBxjrWEe5DyqZ2vDJJXrw0GdhcskbJTxOil_L4DXDi3Jq9qghyHImmzQ4j8pcW8JlQCL4Wyg2so5zwbh85aEQBVagGRHURjcPDG5wG9acT93O8G781rMyZUvfObwNEOr93MNN0ozU58ZR4puNeifuDePMvhTfN-5VxoIgOhWBwHQfvRL6R8b5_oVJigw1EK0OQKnihazcaxxH9XCFWXXQv8fmTTuynF4cY8U3A1u0ybbXkRhTLAmNAKwqv8uAFLM5SyUGHrc8FtVuax");'>
+            <div class="max-w-3xl flex flex-col gap-6">
+                <span class="text-accent-cream uppercase tracking-widest text-sm font-bold">Since 1924 • Napoli</span>
+                <h1 class="text-white text-5xl md:text-7xl font-display font-black leading-tight tracking-tight">
+                    L'Antica Tradizione
+                </h1>
+                <p class="text-accent-cream/90 text-lg md:text-xl font-normal leading-relaxed max-w-2xl mx-auto">
+                    The soul of Naples in every slice. Hand-kneaded dough, sun-ripened tomatoes, and the warmth of our
+                    century-old stone oven.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center mt-4">
+                    <button
+                        class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-lg text-lg font-bold transition-all shadow-xl">
+                        View Full Menu
+                    </button>
+                    <button
+                        class="bg-white/10 hover:bg-white/20 text-white border border-white/30 backdrop-blur-sm px-8 py-4 rounded-lg text-lg font-bold transition-all">
+                        Our Story
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Heritage Section -->
+    <section class="py-20 px-4 max-w-7xl mx-auto @container" id="heritage">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl"
+                    data-alt="Italian chef hand-stretching pizza dough covered in white flour"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAeJpcfQ1TFVPMYnsD1JklR_LN3lTsBDJlHN6jFb6H_1ou_EsoOf2kGxh2ZkUPZ3SM5TVXL4xKrv7eYfDvs5XroTtE2a_cqUNpG8q2LXeWAgh2GXXWGSH4lCDuTQ29fO8RQmGw2pH2jyDmnS3EY9qvChiOOHV449OddVC9j20_xlDjzoPTlpuGYiR4ByhCnxUAfthAgxCugJSnvyTZCltOjNnKW__HslhWJsu5Es1SJJcBKjO0IAV23_vZ1cf96MK_cuOUJNmtnJGM9'); background-size: cover;">
+                </div>
+                <div class="absolute -bottom-6 -right-6 bg-accent-olive p-8 rounded-xl hidden md:block shadow-xl">
+                    <p class="text-accent-cream font-display italic text-2xl">"La Passione per la Pizza"</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-8">
+                <div class="flex flex-col gap-4">
+                    <h2
+                        class="text-accent-burgundy dark:text-primary text-4xl md:text-5xl font-display font-bold leading-tight">
+                        Our Heritage</h2>
+                    <div class="w-20 h-1 bg-accent-olive"></div>
+                </div>
+                <p class="text-slate-700 dark:text-slate-300 text-lg leading-relaxed font-display">
+                    For three generations, the Rossi family has guarded the secrets of the perfect Neapolitan crust. Our
+                    story began in a small cobblestone alley in Naples, where Nonno Vincenzo built our first wood-fired
+                    oven using stones from Mt. Vesuvius.
+                </p>
+                <p class="text-slate-700 dark:text-slate-300 text-lg leading-relaxed font-display">
+                    Today, we maintain those exact traditions. Our dough ferments for 48 hours, resulting in a light,
+                    airy "cornicione" that can only be achieved through patience and the intense heat of our 450°C stone
+                    oven.
+                </p>
+                <div class="grid grid-cols-2 gap-6 mt-4">
+                    <div class="flex flex-col gap-2">
+                        <span class="material-symbols-outlined text-accent-olive text-4xl">eco</span>
+                        <h4 class="font-bold text-lg">DOP Ingredients</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Exclusively imported San Marzano tomatoes
+                            and Buffalo Mozzarella.</p>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <span class="material-symbols-outlined text-accent-olive text-4xl">local_fire_department</span>
+                        <h4 class="font-bold text-lg">Wood-Fired</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Oak and beech wood provide our signature
+                            smoky aroma.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Menu Section -->
+    <section class="bg-accent-cream/30 dark:bg-white/5 py-20" id="menu">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-slate-900 dark:text-slate-100 text-4xl md:text-5xl font-display font-bold mb-4">Our
+                    Signature Pizzas</h2>
+                <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Hand-crafted with passion and the finest
+                    Italian imports.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Pizza Card 1 -->
+                <div
+                    class="bg-background-light dark:bg-background-dark rounded-xl overflow-hidden border border-accent-burgundy/10 shadow-lg group hover:shadow-xl transition-shadow">
+                    <div class="h-64 bg-center bg-cover transition-transform duration-500 group-hover:scale-105"
+                        data-alt="Classic Margherita pizza with fresh basil and melted mozzarella"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBGVTqqhUvq4nysk84VSFhlTfrk5fg4MM9uS2Sa54AdlnX_AO4R3s0z5udlPteniJQss5wPA3cyPzZa8D8rFd6X3jMtJOSOjoqEGzoc8VLCNxQryauK1_ea1rXs2C5ylGzcy5ptCRp6T_pIhA-1_DzEu6RdUaZyR3mIShxJOtB9ilNNvvVUNIVdR0tLQ9ylJceN9iD8WRZugErRFIaok72gE_J1lWhDTRpLhAk-Lmr0pZlmr7l5PZopUf82D-v4igjmVSZxJ3wLlfUV");'>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold font-display">Margherita Extra</h3>
+                            <span class="text-primary font-bold">$16.00</span>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6 italic">
+                            San Marzano DOP, Mozzarella di Bufala, Fresh Basil, Extra Virgin Olive Oil.
+                        </p>
+                        <button
+                            class="w-full py-2 border border-primary text-primary hover:bg-primary hover:text-white rounded-lg font-bold transition-colors">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Pizza Card 2 -->
+                <div
+                    class="bg-background-light dark:bg-background-dark rounded-xl overflow-hidden border border-accent-burgundy/10 shadow-lg group hover:shadow-xl transition-shadow">
+                    <div class="h-64 bg-center bg-cover transition-transform duration-500 group-hover:scale-105"
+                        data-alt="Diavola pizza with spicy salami and chili flakes"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBf1w9j1bqQR_vN6kkrcAzEo7T5-fI8KVI2um3SAW6q7awTMdlJ_hUp5DNt2fkrkmOCpvf0LFwVaQivDDylBf59RJ-icbJ6Q-QyFZPyoyQBD0r_ATa9qsRgtmydbDNgAymhYxCuFgu4tUJyC7Z6BPwqWgHWiR5nxbeFEDU289GQdLTn2y139ltp8F7lPrpIwT8SD-ouqnJR5IP8P5s-17FZsHOg5nEdHE9aCObRbGA4y84wxywSEZJ1TghvaaiaM-e8XRc0AnxYoSOD");'>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold font-display">Diavola</h3>
+                            <span class="text-primary font-bold">$18.50</span>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6 italic">
+                            Spicy Salame Calabrese, Chili Flakes, Mozzarella, Tomato Base, Black Olives.
+                        </p>
+                        <button
+                            class="w-full py-2 border border-primary text-primary hover:bg-primary hover:text-white rounded-lg font-bold transition-colors">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Pizza Card 3 -->
+                <div
+                    class="bg-background-light dark:bg-background-dark rounded-xl overflow-hidden border border-accent-burgundy/10 shadow-lg group hover:shadow-xl transition-shadow">
+                    <div class="h-64 bg-center bg-cover transition-transform duration-500 group-hover:scale-105"
+                        data-alt="Quattro Formaggi pizza with four types of melted Italian cheeses"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATrExL2iNggSzofkMi14ApAjfedSS7yBxPChtDe475n3JodiX6boJ8uDh15Ip5O8dYKSg1IzCNO8Ag0P27x1S7z64-f4WsGj5fJPOUn5S0W3kE4fI3_EUY_MslCo6ShGpVEK2GVnjWmRnQ5eYT30rh2d-EPGYatjZwiGy7bxrmEXKcrZITTW3a7-7E9swv9qRjtnD4Mx0XRlU0Rx4cw3S18TAi1ur0o_iCeEr10hv7MHbGMzPeYRONho7ZQGXe9DQ9uLNGB7a805Xb");'>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold font-display">Quattro Formaggi</h3>
+                            <span class="text-primary font-bold">$19.00</span>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6 italic">
+                            Gorgonzola Dolce, Fontina, Parmigiano Reggiano, Mozzarella, Walnut Dust.
+                        </p>
+                        <button
+                            class="w-full py-2 border border-primary text-primary hover:bg-primary hover:text-white rounded-lg font-bold transition-colors">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <a class="text-primary font-bold hover:underline inline-flex items-center gap-2" href="#">
+                    View Entire Menu <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Special Offer Section -->
+    <section class="py-16 px-4" id="offers">
+        <div class="max-w-7xl mx-auto">
+            <div
+                class="bg-accent-burgundy rounded-2xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-10 overflow-hidden relative">
+                <!-- Background texture-like pattern -->
+                <div class="absolute inset-0 opacity-10"
+                    style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;">
+                </div>
+                <div class="flex-1 z-10 text-center md:text-left">
+                    <span
+                        class="bg-accent-olive text-accent-cream px-3 py-1 rounded text-xs font-bold uppercase tracking-wider mb-4 inline-block">Special
+                        Offer</span>
+                    <h2 class="text-white text-4xl font-display font-bold mb-4 leading-tight">Midweek Family Feast</h2>
+                    <p class="text-accent-cream/80 text-lg mb-8 max-w-lg">
+                        Every Tuesday and Wednesday. 2 Signature Pizzas, 1 Garlic Bread, and a bottle of House Wine for
+                        only $45.
+                    </p>
+                    <button
+                        class="bg-primary hover:bg-white hover:text-primary text-white px-8 py-3 rounded-lg font-bold transition-all shadow-lg">
+                        Claim Offer
+                    </button>
+                </div>
+                <div class="w-full md:w-1/3 z-10">
+                    <div
+                        class="aspect-square bg-white/5 rounded-full border border-white/20 p-4 flex flex-col items-center justify-center text-center">
+                        <span class="text-white text-5xl font-black font-display">$45</span>
+                        <span class="text-accent-cream/60 text-sm uppercase">Limited Time</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact & Footer -->
+    <footer class="bg-background-light dark:bg-background-dark border-t border-accent-burgundy/10 pt-20 pb-10"
+        id="contact">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <div class="flex flex-col gap-6">
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary text-3xl">local_pizza</span>
+                    <h2 class="text-xl font-display font-bold tracking-tight">L'Antica Tradizione</h2>
+                </div>
+                <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                    Preserving the timeless art of Neapolitan pizza making since 1924. Quality ingredients, traditional
+                    methods, authentic taste.
+                </p>
+                <div class="flex gap-4">
+                    <a class="w-10 h-10 rounded-full bg-accent-burgundy/10 flex items-center justify-center text-accent-burgundy hover:bg-primary hover:text-white transition-colors"
+                        href="#">
+                        <span class="material-symbols-outlined text-xl">social_leaderboard</span>
+                    </a>
+                    <a class="w-10 h-10 rounded-full bg-accent-burgundy/10 flex items-center justify-center text-accent-burgundy hover:bg-primary hover:text-white transition-colors"
+                        href="#">
+                        <span class="material-symbols-outlined text-xl">camera</span>
+                    </a>
+                </div>
+            </div>
+            <div class="flex flex-col gap-6">
+                <h4 class="font-bold uppercase text-xs tracking-widest text-primary">Location</h4>
+                <div class="flex flex-col gap-4">
+                    <div class="flex gap-3 items-start">
+                        <span class="material-symbols-outlined text-accent-olive">location_on</span>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">123 Via Napoli, Little Italy<br />New
+                            York, NY 10013</p>
+                    </div>
+                    <div class="flex gap-3 items-start">
+                        <span class="material-symbols-outlined text-accent-olive">call</span>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">+1 (212) 555-0124</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col gap-6">
+                <h4 class="font-bold uppercase text-xs tracking-widest text-primary">Hours</h4>
+                <ul class="text-sm text-slate-600 dark:text-slate-400 flex flex-col gap-2">
+                    <li class="flex justify-between"><span>Mon - Thu</span> <span>12:00 - 22:00</span></li>
+                    <li class="flex justify-between font-bold text-slate-900 dark:text-slate-100"><span>Fri - Sat</span>
+                        <span>12:00 - 23:30</span></li>
+                    <li class="flex justify-between"><span>Sunday</span> <span>13:00 - 21:00</span></li>
+                </ul>
+            </div>
+            <div class="flex flex-col gap-6">
+                <h4 class="font-bold uppercase text-xs tracking-widest text-primary">Newsletter</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400">Join our club for exclusive tastings and secret
+                    recipes.</p>
+                <div class="flex flex-col gap-2">
+                    <input
+                        class="bg-white/5 border border-accent-burgundy/20 rounded-lg px-4 py-2 text-sm focus:ring-1 focus:ring-primary outline-none"
+                        placeholder="Email Address" type="email" />
+                    <button
+                        class="bg-accent-olive text-white py-2 rounded-lg text-sm font-bold hover:bg-accent-olive/90 transition-colors">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto px-4 border-t border-accent-burgundy/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+            <p>© 2024 L'Antica Tradizione. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a class="hover:text-primary" href="#">Privacy Policy</a>
+                <a class="hover:text-primary" href="#">Terms of Service</a>
+                <a class="hover:text-primary" href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
